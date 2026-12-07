@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Min Volume — Quieter Than Your Phone's Minimum Volume for Android</title>
+  <meta name="description" content="Go quieter than your Android phone's minimum volume. 1 dB precision down to -40 dB, sleep timer with gentle fade-out, Quick Settings tile, and dark night UI." />
+  <meta name="keywords" content="quieter than minimum volume android, lower volume below minimum, night listening volume app, sleep timer fade out, ASMR ultra low volume, 最小音量 より小さく, 比最低音量更小" />
+  <link rel="canonical" href="https://play.google.com/store/apps/details?id=com.piggydance.minvolume" />
+  <meta property="og:title" content="Min Volume — Quieter Than Your Phone's Minimum Volume" />
+  <meta property="og:description" content="1 dB ultra-low volume control down to -40 dB, sleep timer with smooth fade-out, and a calm dark night interface." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://play.google.com/store/apps/details?id=com.piggydance.minvolume" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Min Volume: Quieter Than Min",
+    "operatingSystem": "ANDROID",
+    "applicationCategory": "UtilitiesApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.piggydance.minvolume",
+    "description": "Go quieter than your Android phone's minimum volume with 1 dB precision attenuation, sleep timer fade-out, Quick Settings tile, and a dark night interface."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How can I make my Android volume quieter than the lowest setting?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On supported devices, Min Volume applies media audio attenuation below your phone's built-in minimum volume in 1 dB steps down to -40 dB, and runs in a background service so music, videos, podcasts, and ASMR stay quiet across apps."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Min Volume stay active when I switch to YouTube, Spotify, or a podcast app?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On supported devices, the foreground audio service keeps attenuation active when you switch apps. Removing Min Volume from Recents stops the effect."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens when I receive a phone call?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "With Call Auto-Pause enabled, Min Volume suspends attenuation when it detects ringing or a call, and resumes afterward."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #090e1a;
+      --card: #131c2e;
+      --border: #273552;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #a78bfa;
+      --mint: #34d399;
+      --sky: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans CJK SC", sans-serif;
+      background: radial-gradient(circle at top center, #17213b 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 20px 72px; }
+    nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 48px; }
+    .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; }
+    .brand span { color: var(--accent); }
+    .lang-btns button {
+      background: var(--card); color: var(--muted); border: 1px solid var(--border);
+      padding: 6px 12px; border-radius: 999px; cursor: pointer; margin-left: 6px; font-size: 0.85rem;
+    }
+    .lang-btns button.active { color: var(--bg); background: var(--accent); border-color: var(--accent); font-weight: 700; }
+    .hero { text-align: center; padding: 24px 0 40px; }
+    .badge {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(167, 139, 250, 0.14); border: 1px solid rgba(167, 139, 250, 0.4);
+      color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin: 0 0 18px; letter-spacing: -0.03em; }
+    .lead { max-width: 640px; margin: 0 auto 30px; color: var(--muted); font-size: 1.1rem; }
+    .cta {
+      display: inline-block; padding: 14px 28px; border-radius: 14px;
+      background: var(--accent); color: var(--bg); font-weight: 800;
+      text-decoration: none; font-size: 1.02rem; box-shadow: 0 10px 30px rgba(167, 139, 250, 0.25);
+    }
+    .cta:hover { filter: brightness(1.06); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 48px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 22px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.08rem; color: var(--text); }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .faq { margin-top: 56px; }
+    .faq h2 { font-size: 1.5rem; margin-bottom: 16px; }
+    details {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px 20px; margin-bottom: 12px;
+    }
+    summary { cursor: pointer; font-weight: 700; }
+    details p { color: var(--muted); margin: 10px 0 0; font-size: 0.94rem; }
+    footer { text-align: center; margin-top: 64px; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="brand">Min<span>Volume</span></div>
+      <div class="lang-btns">
+        <button onclick="setLang('en')" id="btn-en" class="active">EN</button>
+        <button onclick="setLang('ja')" id="btn-ja">日本語</button>
+        <button onclick="setLang('zh')" id="btn-zh">中文</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="badge" data-i18n="badge">Android · 1 dB Precision · Dark Night UI</div>
+      <h1 data-i18n="title">Quieter than your phone's minimum volume.</h1>
+      <p class="lead" data-i18n="lead">
+        Still too loud at the lowest volume step? Lower system-wide media audio by up to -40 dB with 1 dB precision, gentle sleep fade-out, and one-tap Quick Settings control.
+      </p>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.piggydance.minvolume" target="_blank" rel="noopener" data-i18n="cta">
+        Get Min Volume on Google Play
+      </a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3 data-i18n="f1t">1 dB Precision Down to -40 dB</h3>
+        <p data-i18n="f1d">On supported devices, fine-tune below your device minimum and keep the effect active when switching between music, videos, podcasts, and ASMR.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="f2t">Sleep Timer &amp; Smooth Fade-Out</h3>
+        <p data-i18n="f2d">Choose a gradual fade-out, a pause request for compatible players, or both. Extend the timer by 15 minutes.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="f3t">Output Profiles</h3>
+        <p data-i18n="f3d">Enable output profiles to switch levels automatically for speaker, wired headphones, and Bluetooth.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="f4t">Call Auto-Pause &amp; Voice Clarity</h3>
+        <p data-i18n="f4d">Enable call auto-pause to suspend attenuation during calls. On supported Android 9+ devices, optional voice clarity helps bring out dialogue and limit sudden peaks.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="f5t">Quick Tile, Widget &amp; Notification</h3>
+        <p data-i18n="f5d">Toggle attenuation from Quick Settings, or adjust it in 3 dB steps from the home screen widget or notification.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="f6t">Calm Dark Night Interface</h3>
+        <p data-i18n="f6d">Built specifically for dark bedrooms with zero blinding white glare at 2 AM.</p>
+      </div>
+    </section>
+
+    <section class="faq">
+      <h2 data-i18n="faqTitle">Frequently Asked Questions</h2>
+      <details>
+        <summary data-i18n="q1">How does Min Volume go quieter than the lowest system volume?</summary>
+        <p data-i18n="a1">On supported devices it applies audio attenuation in 1 dB steps down to -40 dB. A foreground service keeps it active when you switch apps. Removing Min Volume from Recents stops the effect.</p>
+      </details>
+      <details>
+        <summary data-i18n="q2">What happens when I receive a phone call?</summary>
+        <p data-i18n="a2">With Call Auto-Pause enabled, Min Volume suspends attenuation when it detects ringing or a call, and resumes afterward.</p>
+      </details>
+      <details>
+        <summary data-i18n="q3">Why does Bluetooth sound slightly different on some phones?</summary>
+        <p data-i18n="a3">Some Android devices enable Bluetooth Absolute Volume by default. Disabling it in Android Developer Options may change the adjustment range, depending on your phone and headphones.</p>
+      </details>
+    </section>
+
+    <footer>© 2026 Piggydance · Min Volume for Android</footer>
+  </div>
+
+  <script>
+    const copy = {
+      en: {
+        badge: "Android · 1 dB Precision · Dark Night UI",
+        title: "Quieter than your phone's minimum volume.",
+        lead: "Still too loud at the lowest volume step? Lower system-wide media audio by up to -40 dB with 1 dB precision, gentle sleep fade-out, and one-tap Quick Settings control.",
+        cta: "Get Min Volume on Google Play",
+        f1t: "1 dB Precision Down to -40 dB",
+        f1d: "On supported devices, fine-tune below your device minimum and keep the effect active when switching between music, videos, podcasts, and ASMR.",
+        f2t: "Sleep Timer & Smooth Fade-Out",
+        f2d: "Choose a gradual fade-out, a pause request for compatible players, or both. Extend the timer by 15 minutes.",
+        f3t: "Output Profiles",
+        f3d: "Enable output profiles to switch levels automatically for speaker, wired headphones, and Bluetooth.",
+        f4t: "Call Auto-Pause & Voice Clarity",
+        f4d: "Enable call auto-pause to suspend attenuation during calls. On supported Android 9+ devices, optional voice clarity helps bring out dialogue and limit sudden peaks.",
+        f5t: "Quick Tile, Widget & Notification",
+        f5d: "Toggle attenuation from Quick Settings, or adjust it in 3 dB steps from the home screen widget or notification.",
+        f6t: "Calm Dark Night Interface",
+        f6d: "Built specifically for dark bedrooms with zero blinding white glare at 2 AM.",
+        faqTitle: "Frequently Asked Questions",
+        q1: "How does Min Volume go quieter than the lowest system volume?",
+        a1: "On supported devices it applies audio attenuation in 1 dB steps down to -40 dB. A foreground service keeps it active when you switch apps. Removing Min Volume from Recents stops the effect.",
+        q2: "What happens when I receive a phone call?",
+        a2: "With Call Auto-Pause enabled, Min Volume suspends attenuation when it detects ringing or a call, and resumes afterward.",
+        q3: "Why does Bluetooth sound slightly different on some phones?",
+        a3: "Some Android devices enable Bluetooth Absolute Volume by default. Disabling it in Android Developer Options may change the adjustment range, depending on your phone and headphones."
+      },
+      ja: {
+        badge: "Android · 1 dB 精密調整 · ダーク夜間UI",
+        title: "スマホの最小音量より、さらに静かに。",
+        lead: "音量を最小にしてもまだ大きい夜に。システム最小音量から最大 -40 dB まで 1 dB 単位で微調整。スリープタイマー・クイック設定タイル対応。",
+        cta: "Google Play で入手",
+        f1t: "1 dB 単位で最大 -40 dB",
+        f1d: "対応端末では、動画・音楽・ラジオ・ASMR のアプリを切り替えても減衰を維持します。",
+        f2t: "フェードアウト付きスリープタイマー",
+        f2d: "終了前のフェードアウトと対応プレーヤーへの一時停止指示を個別に設定。ワンタップで +15 分延長も可能。",
+        f3t: "出力先ごとの自動切替",
+        f3d: "有効にすると、スピーカー・有線イヤホン・Bluetooth ごとに設定した音量を自動適用します。",
+        f4t: "通話時自動一時停止＆ボイス明瞭化",
+        f4d: "着信・通話を検出した際に減衰を一時停止できます。対応する Android 9 以降の端末では、夜間の音声を聞き取りやすくする機能も選べます。",
+        f5t: "タイル・ウィジェット・通知バー操作",
+        f5d: "クイック設定でオン・オフを切り替え、ウィジェットや通知から 3 dB 単位で調整できます。",
+        f6t: "暗い部屋でも目に優しいダークUI",
+        f6d: "就寝前の操作でもまぶしくない落ち着いたダークデザインを採用。",
+        faqTitle: "よくある質問",
+        q1: "どのように端末の最小音量より小さくしていますか？",
+        a1: "対応端末のメディア音声に最大 -40 dB の減衰を適用し、アプリを切り替えても維持します。最近使ったアプリから Min Volume を閉じると減衰は終了します。",
+        q2: "着信や通話の際、音量はどうなりますか？",
+        a2: "通話時の自動一時停止を有効にすると、着信や通話を検出したときに減衰を中断し、終了後に再開します。",
+        q3: "Bluetooth イヤホンで効果が弱い場合は？",
+        a3: "Android の開発者向けオプションで「絶対音量を無効にする」をオンにすると調整幅が広がる場合があります。"
+      },
+      zh: {
+        badge: "Android · 1 dB 精细微调 · 护眼暗色夜间界面",
+        title: "比手机最低音量，更小声。",
+        lead: "按到最低一格依然觉得太吵？在系统最低音量基础上再平滑衰减最高 -40 dB，支持 1 dB 微调、睡眠定时渐弱与下拉快捷磁贴。",
+        cta: "前往 Google Play 获取",
+        f1t: "1 dB 精细衰减，最高 -40 dB",
+        f1d: "在支持的设备上，切换至视频、播客、音乐或 ASMR 应用时，后台音频服务可保持衰减。",
+        f2t: "睡眠定时与平滑渐弱",
+        f2d: "可分别开启结束前渐弱和到时暂停，支持一键延长 15 分钟。播放器支持暂停指令时会暂停播放。",
+        f3t: "按输出设备自动切换",
+        f3d: "开启后，可为扬声器、有线耳机、蓝牙耳机分别设置音量，切换输出时自动应用。",
+        f4t: "来电自动暂停与夜间人声清晰",
+        f4d: "可开启来电自动暂停。在支持此音效的 Android 9+ 设备上，还可开启人声增强与限幅。",
+        f5t: "快捷磁贴、桌面小组件与通知栏控音",
+        f5d: "快捷设置磁贴可开关衰减，桌面小组件与通知栏可按 3 dB 微调音量。",
+        f6t: "护眼暗色夜间界面",
+        f6d: "专为深夜卧室打造，告别刺眼白屏，半夜调音量不晃眼。",
+        faqTitle: "常见问题",
+        q1: "为什么能做到比系统最低音量还小？",
+        a1: "在支持的设备上，应用可对媒体音频施加最高 -40 dB 的衰减。切换应用时仍可生效，从最近任务中划掉 Min Volume 后会停止衰减。",
+        q2: "开启超低音量后接听电话会有影响吗？",
+        a2: "开启来电自动暂停后，检测到响铃或通话时会暂停衰减，通话结束后恢复。",
+        q3: "蓝牙耳机效果偏弱怎么办？",
+        a3: "部分机型默认开启蓝牙绝对音量。在系统开发者选项中关闭“蓝牙绝对音量”后，调节范围可能会变化，具体取决于手机和耳机。"
+      }
+    };
+    function setLang(l) {
+      document.querySelectorAll('.lang-btns button').forEach(b => b.classList.remove('active'));
+      document.getElementById('btn-' + l).classList.add('active');
+      document.documentElement.lang = l;
+      const d = copy[l] || copy.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (d[k]) el.textContent = d[k];
+      });
+    }
+    const navLang = (navigator.language || 'en').toLowerCase();
+    if (navLang.startsWith('ja')) setLang('ja');
+    else if (navLang.startsWith('zh')) setLang('zh');
+  </script>
+</body>
+</html>
