@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://piggydance.tech/sitemap.xml
