@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PiggyDance — Precision Mobile Utilities for Android</title>
-  <meta name="description" content="PiggyDance builds calm, focused Android utilities including Min Volume, RestRoll, EchoSpeak, and Checkinn." />
+  <title>PiggyDance — Precision Apps &amp; Games</title>
+  <meta name="description" content="PiggyDance Studio builds focused mobile utilities, arcade games, and desktop learning tools: Min Volume, RestRoll, Arcane Pinball, Echo Speak, Checkinn, Crit Wooden Fish, and Tijia." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://piggydance.tech/" />
   <meta property="og:site_name" content="PiggyDance" />
-  <meta property="og:title" content="PiggyDance — Precision Mobile Utilities for Android" />
-  <meta property="og:description" content="Calm, precision-crafted utilities for Android: Min Volume, RestRoll, EchoSpeak, and Checkinn." />
+  <meta property="og:title" content="PiggyDance — Precision Apps &amp; Games" />
+  <meta property="og:description" content="Official PiggyDance Studio portal linking to each product's dedicated website, privacy policy, and terms." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://piggydance.tech/" />
   <script type="application/ld+json">
@@ -21,7 +21,12 @@
     "email": "narutow.cn@gmail.com",
     "sameAs": [
       "https://minvolume.piggydance.tech/",
-      "https://play.google.com/store/apps/details?id=com.piggydance.minvolume"
+      "https://restroll.piggydance.tech/",
+      "https://arcanepinball.piggydance.tech/",
+      "https://echospeak.piggydance.tech/",
+      "https://checkinn.piggydance.tech/",
+      "https://woodenfish.piggydance.tech/",
+      "https://tijia.piggydance.tech/"
     ]
   }
   </script>
@@ -36,26 +41,37 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans CJK SC", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "PingFang SC", "Noto Sans CJK SC", sans-serif;
       background: radial-gradient(circle at top center, #17171c 0%, var(--bg) 52%);
       color: var(--text);
       line-height: 1.6;
     }
-    .wrap { max-width: 860px; margin: 0 auto; padding: 48px 20px 80px; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 48px 20px 80px; }
     header { margin-bottom: 44px; }
-    .brand { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; margin: 0 0 10px; }
-    .sub { color: var(--muted); font-size: 1.02rem; margin: 0; max-width: 560px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
-    a.card {
-      display: block; text-decoration: none; color: inherit;
+    .brand { font-size: 2.1rem; font-weight: 800; letter-spacing: -0.03em; margin: 0 0 10px; }
+    .sub { color: var(--muted); font-size: 1.02rem; margin: 0; max-width: 600px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card {
+      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
       background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 22px;
       transition: border-color .18s ease, transform .18s ease;
     }
-    a.card:hover { border-color: rgba(255,255,255,0.28); transform: translateY(-2px); }
-    .tag { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
-    h2 { margin: 6px 0 6px; font-size: 1.2rem; }
-    p { margin: 0; color: var(--muted); font-size: 0.92rem; }
-    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    .card:hover { border-color: rgba(255,255,255,0.26); transform: translateY(-2px); }
+    .card-main { text-decoration: none; color: inherit; display: block; }
+    .tag { font-size: 0.74rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+    h2 { margin: 6px 0 6px; font-size: 1.18rem; }
+    p { margin: 0; color: var(--muted); font-size: 0.91rem; }
+    .card-links {
+      display: flex; flex-wrap: wrap; gap: 12px; padding-top: 12px;
+      border-top: 1px solid var(--border); font-size: 0.8rem;
+    }
+    .card-links a { color: var(--muted); text-decoration: none; }
+    .card-links a:hover { color: var(--text); text-decoration: underline; }
+    footer {
+      margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 0.85rem; display: flex; flex-wrap: wrap;
+      justify-content: space-between; gap: 12px;
+    }
     footer a { color: var(--text); text-decoration: none; }
   </style>
 </head>
@@ -63,29 +79,92 @@
   <div class="wrap">
     <header>
       <h1 class="brand">PiggyDance</h1>
-      <p class="sub">Calm, precision-crafted utilities for Android.</p>
+      <p class="sub">Calm, precision-crafted apps, games, and learning tools. Each product maintains its own dedicated site, privacy policy, and terms.</p>
     </header>
     <section class="grid">
-      <a class="card" href="https://minvolume.piggydance.tech/">
-        <div class="tag">Audio Utility</div>
-        <h2>Min Volume ↗</h2>
-        <p>Go quieter than your phone's minimum volume with 1 dB precision down to −40 dB and a sleep timer.</p>
-      </a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.piggydance.lowpowercamera" target="_blank" rel="noopener">
-        <div class="tag">Camera Utility</div>
-        <h2>RestRoll ↗</h2>
-        <p>Keep recording smoothly with the screen locked.</p>
-      </a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=io.piggydance.echospeak" target="_blank" rel="noopener">
-        <div class="tag">Voice Practice</div>
-        <h2>EchoSpeak ↗</h2>
-        <p>Speak, then hear it back clearly.</p>
-      </a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=io.piggydance.checkinn" target="_blank" rel="noopener">
-        <div class="tag">Productivity</div>
-        <h2>Checkinn ↗</h2>
-        <p>NFC check-ins and work hour tracking.</p>
-      </a>
+      <div class="card">
+        <a class="card-main" href="https://minvolume.piggydance.tech/">
+          <div class="tag">Android · Audio Utility</div>
+          <h2>Min Volume ↗</h2>
+          <p>Go quieter than your phone's minimum volume with 1 dB precision down to −40 dB and a sleep timer.</p>
+        </a>
+        <div class="card-links">
+          <a href="https://minvolume.piggydance.tech/privacy.html">Privacy</a>
+          <a href="https://minvolume.piggydance.tech/terms.html">Terms</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a class="card-main" href="https://restroll.piggydance.tech/">
+          <div class="tag">Android · Camera Utility</div>
+          <h2>RestRoll ↗</h2>
+          <p>True OLED black-screen and lock-screen 1080p video recording with crash-safe local MP4 saving.</p>
+        </a>
+        <div class="card-links">
+          <a href="https://restroll.piggydance.tech/privacy.html">Privacy</a>
+          <a href="https://restroll.piggydance.tech/terms.html">Terms</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a class="card-main" href="https://arcanepinball.piggydance.tech/">
+          <div class="tag">Android · Arcade Game</div>
+          <h2>Arcane Pinball ↗</h2>
+          <p>Arcade pinball physics meets roguelike big-wave horde combat with custom table gadgets and 30 chapters.</p>
+        </a>
+        <div class="card-links">
+          <a href="https://arcanepinball.piggydance.tech/privacy.html">Privacy</a>
+          <a href="https://arcanepinball.piggydance.tech/terms.html">Terms</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a class="card-main" href="https://echospeak.piggydance.tech/">
+          <div class="tag">Android · Voice Practice</div>
+          <h2>Echo Speak ↗</h2>
+          <p>Speak naturally and hear your voice played back clearly with on-device speech detection.</p>
+        </a>
+        <div class="card-links">
+          <a href="https://echospeak.piggydance.tech/privacy.html">Privacy</a>
+          <a href="https://echospeak.piggydance.tech/terms.html">Terms</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a class="card-main" href="https://checkinn.piggydance.tech/">
+          <div class="tag">Android · Productivity</div>
+          <h2>Checkinn ↗</h2>
+          <p>One-tap NFC check-ins, daily work-hour goals, and offline weekly/monthly attendance tracking.</p>
+        </a>
+        <div class="card-links">
+          <a href="https://checkinn.piggydance.tech/privacy.html">Privacy</a>
+          <a href="https://checkinn.piggydance.tech/terms.html">Terms</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a class="card-main" href="https://woodenfish.piggydance.tech/">
+          <div class="tag">Android · Relaxation</div>
+          <h2>Crit Wooden Fish (暴击木鱼) ↗</h2>
+          <p>Tactile electronic wooden fish acoustics paired with crisp critical-hit bursts for quick breaks.</p>
+        </a>
+        <div class="card-links">
+          <a href="https://woodenfish.piggydance.tech/privacy.html">Privacy</a>
+          <a href="https://woodenfish.piggydance.tech/terms.html">Terms</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <a class="card-main" href="https://tijia.piggydance.tech/">
+          <div class="tag">macOS · Reading Practice</div>
+          <h2>题夹 (Tijia) ↗</h2>
+          <p>Focused reading comprehension practice for macOS with shared question sets and local progress.</p>
+        </a>
+        <div class="card-links">
+          <a href="https://tijia.piggydance.tech/privacy.html">隐私政策</a>
+          <a href="https://tijia.piggydance.tech/terms.html">用户协议</a>
+        </div>
+      </div>
     </section>
     <footer>
       <span>© 2026 PiggyDance</span>
